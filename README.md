@@ -6,7 +6,7 @@ I’m a Data Science and AI graduate. I build data pipelines with Python and SQL
 
 ## Featured projects
 
-### [Jordan Retail Data Warehouse](https://github.com/zoulqqq/jordan-retail-data-warehouse/tree/jordan-retail-data-warehouse)
+### [Jordan Retail Data Warehouse](https://github.com/zoulqqq/jordan-retail-data-warehouse)
 
 `Python` `pandas` `PostgreSQL` `Docker Compose`
 
@@ -14,7 +14,7 @@ How should a store report a partial refund when the original sale happened last 
 
 I modeled 100,000 synthetic sales records from 50,000 transactions across four Jordanian stores in a star schema. I built an incremental ETL pipeline with validation checks and used SQL window functions to compare branch performance.
 
-[Explore the data model](https://github.com/zoulqqq/jordan-retail-data-warehouse/blob/jordan-retail-data-warehouse/docs/design.md) · [View the monthly report](https://github.com/zoulqqq/jordan-retail-data-warehouse/blob/jordan-retail-data-warehouse/examples/monthly_sales.csv)
+[Explore the data model](https://github.com/zoulqqq/jordan-retail-data-warehouse/blob/main/docs/design.md) · [View the monthly report](https://github.com/zoulqqq/jordan-retail-data-warehouse/blob/main/examples/monthly_sales.csv)
 
 ### [QABAS](https://github.com/zoulqqq/qabas) · Multilingual student feedback
 
