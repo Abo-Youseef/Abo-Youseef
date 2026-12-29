@@ -1,4 +1,4 @@
-# Omar Yousef Alzoul
+# Omar Yousef Al-Zoul
 
 **Data Engineer** · Amman, Jordan · [LinkedIn](https://www.linkedin.com/in/omaralzoul)
 
