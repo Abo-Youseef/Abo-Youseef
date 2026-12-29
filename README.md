@@ -4,7 +4,9 @@
 
 Amman, Jordan · [LinkedIn](https://www.linkedin.com/in/omaralzoul)
 
-Data Science and AI graduate with hands-on experience in incremental ETL, data warehousing, and cloud data engineering. I build data pipelines and analytical solutions using Python, SQL, PySpark, and Microsoft Azure.
+Data Science and AI graduate with Microsoft’s Fabric Data Engineer Associate certification and hands-on
+experience building ETL pipelines. Applied SQL and Python in data warehousing projects. Mentored 200 students
+in cloud computing, databases, and data engineering.
 
 ## Featured projects
 
