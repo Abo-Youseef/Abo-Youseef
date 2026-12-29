@@ -1,32 +1,47 @@
 # Omar Yousef Al-Zoul
 
-**Data Engineer** · Amman, Jordan · [LinkedIn](https://www.linkedin.com/in/omaralzoul)
+**Data Engineer | Microsoft Certified Fabric Data Engineer Associate**
 
-Data Science and AI graduate with Microsoft’s Fabric Data Engineer Associate certification and hands-on
-experience building ETL pipelines. Applied SQL and Python in data warehousing projects. Mentored 200 students
-in cloud computing, databases, and data engineering.
+Amman, Jordan · [LinkedIn](https://www.linkedin.com/in/omaralzoul)
+
+Data Science and AI graduate with hands-on experience in incremental ETL, data warehousing, and cloud data engineering. I build data pipelines and analytical solutions using Python, SQL, PySpark, and Microsoft Azure.
 
 ## Featured projects
 
-### [Jordan Retail Data Warehouse](https://github.com/zoulqqq/jordan-retail-data-warehouse)
+### 1. [QABAS](https://github.com/Abo-Youseef/qabas) — University Feedback Analytics
+
+`Python` `PySpark` `Delta Lake` `Airflow` `PostgreSQL` `FastAPI` `LangGraph`
+
+Graduation project combining multilingual student feedback analysis with incremental data processing. Designed an analytics pipeline for complaint records and status histories, with deduplication and PostgreSQL reporting. The public demo uses synthetic data.
+
+### 2. [Jordan Retail Data Warehouse](https://github.com/Abo-Youseef/jordan-retail-data-warehouse)
 
 `Python` `pandas` `PostgreSQL` `Docker Compose`
 
-How should a store report a partial refund when the original sale happened last month?
+Modeled 100,000 synthetic sales records from 50,000 transactions across four Jordanian stores using a star schema. Built incremental ETL with validation checks and SQL reporting to compare branch performance.
 
-I modeled 100,000 synthetic sales records from 50,000 transactions across four Jordanian stores in a star schema. I built an incremental ETL pipeline with validation checks and used SQL window functions to compare branch performance.
+[Data model](https://github.com/Abo-Youseef/jordan-retail-data-warehouse/blob/main/docs/design.md) · [Monthly report](https://github.com/Abo-Youseef/jordan-retail-data-warehouse/blob/main/examples/monthly_sales.csv)
 
-[Explore the data model](https://github.com/zoulqqq/jordan-retail-data-warehouse/blob/main/docs/design.md) · [View the monthly report](https://github.com/zoulqqq/jordan-retail-data-warehouse/blob/main/examples/monthly_sales.csv)
+### 3. Cloud ETL Pipelines
 
-### [QABAS](https://github.com/zoulqqq/qabas) · Multilingual student feedback
+`Microsoft Fabric` `Azure Data Factory` `Python`
 
-`FastAPI` `LangGraph` `Python` `PostgreSQL`
+Built cloud ETL pipelines and automated data ingestion using Python on virtual machines during university workshops.
 
-For my graduation project, I used FastAPI and LangGraph to classify feedback by topic and assess urgency. I prepared complaint records and status histories for analysis and explored how to load updates without duplicating complaints. Explore the [PySpark pipeline and synthetic demo](https://github.com/zoulqqq/qabas/tree/main/data-engineering).
+## Technical skills
 
-## Teaching & cloud engineering
+- **Languages:** Python, SQL
+- **Data engineering:** PySpark, Delta Lake, Airflow, incremental ETL, dimensional modeling
+- **Databases:** PostgreSQL
+- **Cloud:** Microsoft Fabric, Azure Data Factory, Microsoft Azure
+- **Tools:** Git, GitHub, Docker Compose
 
-At Zarqa University, I mentored **200 students** in cloud computing, databases and data engineering. In a university workshop, I built ETL pipelines with Microsoft Fabric and Azure Data Factory and used Python to automate data ingestion on virtual machines.
+## Leadership & training
+
+**Team Lead & Instructor — Zarqa University**
+
+- Led a 10-member training team and delivered lectures on cloud computing, databases, and data engineering using Microsoft Azure and AWS.
+- Trained 200 of the 500 students in the initiative; 100 of my students earned Microsoft certifications.
 
 ## Microsoft certifications
 
