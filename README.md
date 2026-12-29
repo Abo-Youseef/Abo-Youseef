@@ -1,8 +1,9 @@
 # Omar Yousef Al-Zoul
 
 **Data Engineer** · Amman, Jordan · [LinkedIn](https://www.linkedin.com/in/omaralzoul)
-
-I’m a Data Science and AI graduate. I build data pipelines with Python and SQL. My projects explore how to keep reports accurate when source records change, from corrected sales receipts to student complaints that move through several stages.
+Data Science and AI graduate with Microsoft’s Fabric Data Engineer Associate certification and hands-on
+experience building ETL pipelines. Applied SQL and Python in data warehousing projects. Mentored 200 students
+in cloud computing, databases, and data engineering.
 
 ## Featured projects
 
